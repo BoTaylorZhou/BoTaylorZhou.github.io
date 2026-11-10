@@ -45,7 +45,7 @@ author_profile: false
       <ul>
         <li><span style="color: #800000;">Theory and applications of rational inattention: A review</span>. <strong>Bo Zhou</strong>, Ronghui Liu (corresponding author). Submitted October 1, 2026.</li>
         <li><span style="color: #800000;">Rationally inattentive route choice: A link-based model</span>. <strong>Bo Zhou</strong>, Ronghui Liu (corresponding author). Submitted June 26, 2026.</li>
-        <li><span style="color: #800000;">Multi-stage planning of fast-charging stations using distributionally robust optimization</span>. Wanqing Jiang, Yuefei Yuan, <strong>Bo Zhou</strong> (corresponding author), Qiankun Song. Submitted July 8, 2025.</li>
+        <li><span style="color: #800000;">Multi-stage planning of fast-charging stations using distributionally robust optimization</span>. Wanqing Jiang (my graduate student), Yuefei Yuan, <strong>Bo Zhou</strong> (corresponding author), Qiankun Song. Submitted July 8, 2025.</li>
       </ul>
     </div>
   </div>
