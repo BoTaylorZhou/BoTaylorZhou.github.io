@@ -43,6 +43,7 @@ author_profile: false
     <div>
       <h2>Working papers</h2>
       <ul>
+         <li><span style="color: #800000;">A multilevel entropic mirror descent method for solving the generalised rationally inattentive route choice model</span>. Yixin Su (graduate student), <strong>Bo Zhou</strong> (corresponding author), Tangjian Wei, Yuefei Yuan. </li>
         <li><span style="color: #800000;">Theory and applications of rational inattention: A review</span>. <strong>Bo Zhou</strong>, Ronghui Liu (corresponding author). Submitted October 1, 2026.</li>
         <li><span style="color: #800000;">Rationally inattentive route choice: A link-based model</span>. <strong>Bo Zhou</strong>, Ronghui Liu (corresponding author). Submitted December 29, 2026.</li>
         <li><span style="color: #800000;">Multi-stage planning of fast-charging stations using distributionally robust optimization</span>. Wanqing Jiang (graduate student), Yuefei Yuan, <strong>Bo Zhou</strong> (corresponding author), Qiankun Song. Submitted July 8, 2025.</li>
